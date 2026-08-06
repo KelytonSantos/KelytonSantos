@@ -1,7 +1,9 @@
 # Olá, eu sou o Kelyton de Lucas! 👋
 
 🎓 **Estudante de Engenharia de Software** na Universidade de Brasília (UnB)
+
 💼 **Software Engineering Student | Backend & Systems Programming**
+
 🔧 **Técnico em Eletrônica**
 
 ---
