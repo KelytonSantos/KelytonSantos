@@ -16,7 +16,8 @@
 * 🧠 Estou sempre estudando estruturas de dados, algoritmos e arquitetura de software.
 * 👨‍🏫 Atuei como monitor de **Programação Orientada a Objetos (POO)** na Universidade de Brasília, auxiliando alunos nos conceitos fundamentais da disciplina.
 
-[![My Awesome Stats](https://awesome-github-stats.azurewebsites.net/user-stats/KelytonSantos?cardType=github&theme=tokyonight&fontFamily=&preferLogin=true)](https://git.io/awesome-stats-card)
+[![KelytonSantos' GitHub stats](https://gitshine.com/card/KelytonSantos?theme=tokyonight)](https://gitshine.com/stats/KelytonSantos)
+
 ---
 
 ## 🛠️ Tecnologias & Ferramentas
