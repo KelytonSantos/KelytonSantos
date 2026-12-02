@@ -1,82 +1,37 @@
 # Olá, eu sou o Kelyton de Lucas! 👋
 
-🎓 **Estudante de Engenharia de Software** na Universidade de Brasília (UnB)
-
-💼 **Software Engineering Student | Backend & Systems Programming**
-
-🔧 **Técnico em Eletrônica**
+🎓 **Engenharia de Software (UnB)** · 🔧 **Técnico em Eletrônica** · 💻 **Backend & Systems Programming**
 
 ---
 
 ## 💻 Sobre mim
 
-* ☕ Desenvolvo aplicações backend utilizando **Java**, **Spring Boot**, **PostgreSQL** e arquitetura de APIs REST.
-* ⚙️ Tenho grande interesse por **C++**, programação de sistemas, concorrência, redes de computadores e desenvolvimento de software de alto desempenho.
-* 🌐 Gosto de construir projetos do zero para compreender seu funcionamento, explorando áreas como **visão computacional**, **processamento de linguagem natural (NLP)** e **sistemas embarcados**.
-* 🧠 Estou sempre estudando estruturas de dados, algoritmos e arquitetura de software.
-* 👨‍🏫 Atuei como monitor de **Programação Orientada a Objetos (POO)** na Universidade de Brasília, auxiliando alunos nos conceitos fundamentais da disciplina.
+Desenvolvo aplicações backend com **Java** e **Spring Boot**, com forte interesse em **C++**, programação de sistemas, redes e software de alto desempenho. Gosto de construir projetos do zero — de sistemas embarcados e IoT a visão computacional — para entender como tudo funciona por baixo dos panos. Também atuei como monitor de **POO** na UnB.
 
-[![KelytonSantos' GitHub stats](https://gitshine.com/card/KelytonSantos?theme=tokyonight)](https://gitshine.com/stats/KelytonSantos)
+[![Top Languages](https://gitshine.com/card/KelytonSantos?theme=tokyonight&layout=languages)](https://gitshine.com/stats/KelytonSantos)
 
 ---
 
-## 🛠️ Tecnologias & Ferramentas
+## 🛠️ Stack & Estudos
 
-### 💻 Linguagens
-
-* Java
-* C++
-* C
-* Python
-* SQL
-
-### 🚀 Backend
-
-* Spring Boot
-* Spring Security
-* Spring Data JPA
-* Hibernate
-* REST APIs
-
-### 🖥️ Sistemas & Infraestrutura
-
-* Linux (Ubuntu)
-* Docker
-* Git
-
-### 🔬 Áreas de Interesse
-
-* Sistemas Distribuídos
-* Redes de Computadores
-* Programação Concorrente
-* Sistemas Embarcados
-* Visão Computacional (OpenCV)
-* Processamento de Linguagem Natural (NLP)
+* **Linguagens:** Java · C++ · C · Python · SQL
+* **Backend:** Spring Boot · Spring Security · Spring Data JPA · Hibernate · PostgreSQL · REST APIs
+* **Infra & Ferramentas:** Linux (Ubuntu) · Docker · Nginx · Git
+* **Foco atual:** Sistemas Distribuídos · Redes TCP/IP · Concorrência em C++ · JVM · Sistemas Operacionais · Estruturas de Dados · Sistemas Embarcados & OpenCV
 
 ---
 
-## 🚀 Alguns projetos
+## 🚀 Projetos em destaque
 
-* 🔀 **Reverse Proxy & Load Balancer** — Implementação em C++ com arquitetura modular, sockets TCP e algoritmo Round Robin.
-* 👁️ **Face Tracking com ESP32** — Sistema de visão computacional utilizando OpenCV integrado a microcontroladores.
-* 🧠 **Brainrot Analyzer** — Analisador de linguagem natural baseado em grafos para exploração de relações entre palavras.
-* 🌐 **MUSA** — Rede social acadêmica desenvolvida em Java com Spring Boot, PostgreSQL e autenticação via Spring Security.
+* 🔀 **[Reverse Proxy & Load Balancer](https://github.com/KelytonSantos/load-balancer)** — Balanceador de carga concorrente em C++17 com sockets POSIX, Round Robin atômico, *health check* e *rate limiting* (Token Bucket).
+* 🏋️ **[HevyTwo](https://github.com/KelytonSantos/HevyTwo)** *(+ [App Android](https://github.com/KelytonSantos/HevyTwo-Front))* — App de treinos full-stack com Java 21, Spring Boot, JWT, PostgreSQL, Caffeine Cache e cliente em Kotlin/Jetpack Compose.
+* 📡 **[Eletrojun IoT](https://github.com/KelytonSantos/PS_Eletronjun)** — Plataforma distribuída de monitoramento com ESP32, MQTT, Spring Boot, serviços Python, Nginx e Docker Compose.
+* 👁️ **[Face Tracking com ESP32](https://github.com/KelytonSantos/ComputerVision)** — Sistema de visão computacional em C++ (OpenCV) com controle PID e comunicação serial integrado a microcontrolador.
+* 🌐 **[MUSA](https://github.com/fga-eps-mds/2025.2-Inti)** — Rede social acadêmica desenvolvida na UnB com Java, Spring Boot, JWT, PostgreSQL e Capacitor.
 
----
-
-## 📈 Atualmente estudando
-
-* Arquitetura de Sistemas Distribuídos
-* Concorrência em C++
-* Redes TCP/IP
-* JVM e ecossistema Java
-* Estruturas de Dados e Algoritmos
-* Sistemas Operacionais
 ---
 
 ## 📬 Contato
 
-<div>
-<a href = "mailto:kelytonlucas@gmail.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" target="_blank"></a>
-<a href="https://www.linkedin.com/in/kelyton-lucas-4a892a1b6/" target="_blank"><img src="https://img.shields.io/badge/-LinkedIn-%230077B5?style=for-the-badge&logo=linkedin&logoColor=white" target="_blank"></a>   
-</div>
+<a href="mailto:kelytonlucas@gmail.com" target="_blank"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail"></a>
+<a href="https://www.linkedin.com/in/kelyton-lucas-4a892a1b6/" target="_blank"><img src="https://img.shields.io/badge/-LinkedIn-%230077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
